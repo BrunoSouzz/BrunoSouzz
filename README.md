@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:1E1B4B,100:4F46E5&height=175&section=header&text=Bruno%20Amorim.&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=Software%20%26%20Web%20Developer&descSize=17&descAlignY=57&animation=fadeIn" alt="Bruno Amorim Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,55:1E1B4B,100:4F46E5&height=220&section=header&text=Bruno%20Amorim.&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Software%20%26amp%3B%20Web%20Developer&descSize=17&descAlignY=53&animation=fadeIn" alt="Bruno Amorim Banner" />
 
   <a href="https://devamorim.vercel.app" target="_blank">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=640&height=34&lines=bruno%40github%3A~%24+whoami+%E2%80%94+Software+%26+Web+Developer;bruno%40github%3A~%24+cat+stack.txt+%E2%80%94+Vue.js+%C2%B7+Node.js+%C2%B7+Python+%C2%B7+Java;bruno%40github%3A~%24+echo+%24STATUS+%E2%80%94+AVAILABLE_FOR_BUILD" alt="Terminal Typing SVG" />
